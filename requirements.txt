@@ -50,3 +50,7 @@ safetensors>=0.4.3
 huggingface_hub
 dotenv
 jinja2
+
+# Protocol Buffers
+protobuf>=6.33.0
+sentencepiece>=0.2.1
